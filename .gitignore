@@ -239,3 +239,12 @@ compile_commands.json
 
 # Rust lib
 Cargo.lock
+
+# Paper manuscripts are maintained in their own repositories.
+# Local copies stay on disk and are not part of this code repo.
+/Cachet_VLDB2027/
+/Cachet_VLDB2027_1201/
+/Cachet_MLSys2027/
+/SafeKV_Usenix_Sec/
+/safekv.md
+/Exp-placeholder.md
